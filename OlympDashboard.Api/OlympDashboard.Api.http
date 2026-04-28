@@ -1,0 +1,6 @@
+@OlympDashboard.Api_HostAddress = http://localhost:5253
+
+GET {{OlympDashboard.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
